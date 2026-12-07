@@ -37,7 +37,7 @@ Measured against the local ARES FastAPI (`uvicorn`) server running on `http://12
 ### Server Resource & UI Verification Summary
 - **Backend Memory (`uvicorn`):** **221 MB** Working Set RAM (cumulative CPU time: `48.7 s`).
 - **Browser Rendering Verification (`http://127.0.0.1:8000`):** 2D Tactical Map, 3D Mars Globe, and Mars 360° Street View (`5×5 Chunks: 25/25`) all rendered cleanly with **0 console errors**.
-- **Automated Test Coverage:** 146 backend tests (`tests/`) + 19 core tests (`../tests/`) + 32 Flutter tests (`ares_tablet/test/`).
+- **Automated Test Coverage:** 150 backend tests (`backend/tests/`) + 32 Flutter tests (`ares_tablet/test/`).
 
 ---
 
