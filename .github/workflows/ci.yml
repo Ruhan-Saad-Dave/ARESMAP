@@ -31,5 +31,6 @@ jobs:
         working-directory: backend
         env:
           MONGO_URI: ""
+          PYTHONPATH: "."
         run: |
-          pytest tests/test_astar.py tests/test_safety.py tests/test_mars_time.py tests/test_api.py -k "not climate" -v
+          python -m pytest tests/test_astar.py tests/test_safety.py tests/test_mars_time.py tests/test_api.py -k "not climate" -v
